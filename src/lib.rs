@@ -68,6 +68,7 @@ macro_rules! aoc {
 pub fn get_day(day: u32) -> Option<(DayFn, DayFn)> {
     return match day {
         1 => aoc!(01, 208811148, 36672000),
+        2 => aoc!(02),
         _ => {
             eprintln!("Unknown day: {}", day);
             return None;
